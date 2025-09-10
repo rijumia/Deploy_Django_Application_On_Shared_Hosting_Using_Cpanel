@@ -1,6 +1,6 @@
-# Deploy-Django-Application-on-Shared-Hosting-using-Cpanel
+# 🚀Deploy-Django-Application-on-Shared-Hosting-using-Cpanel
 
-## Context
+## 📌Context
 - [Step-01: Prepare Django Project](#step-01-prepare-django-project)
 - [Step-02: Logging Into the Cpanel](#-step-02-logged-in-into-the-cpanel-dashboard)
 - [Step-03: Create Subdomain](#-step-03--create-sub-domain-if-needed)
@@ -11,7 +11,7 @@
     - [If You Have Terminal Access](#if-you-have-terminal)
     - [If You Don't Have Terminal Access](#if-you-dont-have-terminal-access)
 
-## ✅ Step-01: Prepare Django Project
+## ✅1️⃣ Step-01: Prepare Django Project
 
 ### 🔹Modify `settings.py`
 
@@ -135,9 +135,9 @@
    ```
 📒[Go To Context](#context)
 
-## ✅ Step-02: Logged-in into the Cpanel Dashboard
+## ✅2️⃣ Step-02: Logged-in into the Cpanel Dashboard
 
-## ✅ Step-03:  Create Sub-Domain (if needed):
+## ✅3️⃣ Step-03:  Create Sub-Domain (if needed):
 
 - After login search `Domains`
 ![image.png](/docs-img/image-3.png)
@@ -149,7 +149,7 @@
     ```
 
 📒[Go To Context](#context)
-## ✅ Step-04:  Setup Application:
+## ✅4️⃣ Step-04:  Setup Application:
 
 - Go to `Setup Python App` page
 ![image.png](/docs-img/image-4.png)
@@ -162,7 +162,7 @@
 
 📒[Go To Context](#context)
 
-## ✅ Step-05:  Setup MySQL Database (If you want)
+## ✅5️⃣ Step-05:  Setup MySQL Database (If you want)
 
 ### 🔹Setup Database on the Cpanel
 
@@ -203,7 +203,7 @@ DATABASES = {
 
 📒[Go To Context](#context)
 
-## ✅ Step-06:  Upload Project Files
+## ✅6️⃣ Step-06:  Upload Project Files
 
 - Go to `File Manager` page
 - Find the Application root directory.
@@ -218,7 +218,7 @@ DATABASES = {
 
 📒[Go To Context](#context)
 
-## ✅ Step-07:  Final Setup
+## ✅7️⃣ Step-07:  Final Setup
 
 - Go to `Setup Python App` page
 - Select your app and click Edit Icon
