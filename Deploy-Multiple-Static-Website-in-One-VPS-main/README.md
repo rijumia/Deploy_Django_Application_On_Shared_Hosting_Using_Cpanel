@@ -43,7 +43,7 @@ certbot --nginx -d your_domain_name
 
 ### 🔹 Single website configuration:
 
-### 🔹 Step-1 : Create directories on VPS:
+### 🔹 Step-1️⃣ : Create directories on VPS:
 
 ```cmd
 mkdir -p /var/www/your_domain_name
@@ -52,7 +52,7 @@ chown -R $USER:$USER /var/www/your_domain_name
 
 `Note:` Recommendation to use domain name for clarity. You can used any name
 
-### 🔹 Step-2 : Upload all:
+### 🔹 Step-2️⃣ : Upload all:
 
 Open New CMD then, using `cd` go to the the root directory, where your project folder are stored. Then  run this command:
 
@@ -62,7 +62,7 @@ scp -r your_folder_name/* root@your_vps_ip:/var/www/your_domain_name/
 
 `Note:` Recommendation to use domain name for clarity. You can used any name
 
-### 🔹 Step-3 : Configure Nginx server blocks
+### 🔹 Step-3️⃣ : Configure Nginx server blocks
 
 ```cmd
 sudo vim /etc/nginx/sites-available/your_domain_name
@@ -113,13 +113,13 @@ server {
 
 `Note:` Must be change the project directory file and folder name
 
-### 🔹 Step-4 : Set Permissions
+### 🔹 Step-4️⃣ : Set Permissions
 
 ```cmd
 sudo chown -R www-data:www-data /var/www/your_domain_or_folder_name
 ```
 
-### 🔹 Step 5: Enable the sites
+### 🔹 Step 5️⃣: Enable the sites
 
 ```bash
 sudo ln -s /etc/nginx/sites-available/company.mrshakil.space /etc/nginx/sites-enabled/
@@ -127,7 +127,7 @@ sudo ln -s /etc/nginx/sites-available/company.mrshakil.space /etc/nginx/sites-en
 
 `Note:` Here `your_domain_name` must be the same as the Nginx config sites-available file name.
 
-### 🔹 Step 6: Reload and Restart the server
+### 🔹 Step 6️⃣: Reload and Restart the server
 
 ```bash
 sudo nginx -t
