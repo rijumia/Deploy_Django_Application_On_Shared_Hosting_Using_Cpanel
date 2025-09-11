@@ -1,6 +1,6 @@
 # Deploy-Multiple-Static-Website-in-One-VPS
 
-## ✅ Step 1: Point Domain/Subdomain to VPS
+## ✅1️⃣ Step 1: Point Domain/Subdomain to VPS
 Go to your domain provider account. At first you need to point your domain /subdomain to your VPS. Then, you would create a `A` record for `VPS_IPv4` and a `AAA` record for `VPS_IPv6`
 
 | Type | Name | Target | Proxy |
@@ -12,20 +12,20 @@ Go to your domain provider account. At first you need to point your domain /subd
 
 `Note:` If you used main domain you need to change the Name. Used `@` for the `IPv4` and used `www` for the `IPv6`
 
-## ✅ Step 2: Login Into VPS:
+## ✅2️⃣ Step 2: Login Into VPS:
 
 ```cmd
 ssh root@your-vps-ip
 ```
 
-## ✅ Step 3: Install Nginx
+## ✅3️⃣ Step 3: Install Nginx
 
 ```cmd
 sudo apt update
 sudo apt install nginx -y
 ```
 
-## ✅ Step 4: Add SSL (Recommended)
+## ✅4️⃣ Step 4: Add SSL (Recommended)
 
 ### 🔹 To add SSL install Certbot
 
@@ -39,7 +39,7 @@ apt install certbot python3-certbot-nginx -y
 certbot --nginx -d your_domain_name
 ```
 
-## ✅ Step 5: Configure Nginx for multiple sites
+## ✅5️⃣ Step 5: Configure Nginx for multiple sites
 
 ### 🔹 Single website configuration:
 
