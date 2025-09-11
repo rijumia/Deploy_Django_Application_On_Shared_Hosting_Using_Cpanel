@@ -119,7 +119,7 @@ server {
 sudo chown -R www-data:www-data /var/www/your_domain_or_folder_name
 ```
 
-### 🔹 Step 5️⃣: Enable the sites
+### 🔹 Step-5️⃣: Enable the sites
 
 ```bash
 sudo ln -s /etc/nginx/sites-available/company.mrshakil.space /etc/nginx/sites-enabled/
@@ -127,7 +127,7 @@ sudo ln -s /etc/nginx/sites-available/company.mrshakil.space /etc/nginx/sites-en
 
 `Note:` Here `your_domain_name` must be the same as the Nginx config sites-available file name.
 
-### 🔹 Step 6️⃣: Reload and Restart the server
+### 🔹 Step-6️⃣: Reload and Restart the server
 
 ```bash
 sudo nginx -t
